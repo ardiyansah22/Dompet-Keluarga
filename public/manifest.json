@@ -1,0 +1,11 @@
+{
+  "name": "Dompet Keluarga",
+  "short_name": "Dompet Keluarga",
+  "description": "Aplikasi pencatatan pengeluaran berbasis budget keluarga",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "orientation": "portrait"
+}
